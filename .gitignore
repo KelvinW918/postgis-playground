@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+visualization/*.html
+!visualization/postgis_playground_map.html
+.env
+postgis_data/
